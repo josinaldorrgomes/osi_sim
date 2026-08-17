@@ -1,6 +1,6 @@
-# Simulador Visual do Modelo OSI (em C)
+# Simulador Visual do Modelo OSI (em C e em Python)
 
-Programa de terminal, escrito em C puro, que simula visualmente e em
+Programa de terminal, escrito em C puro e Python, que simula visualmente e em
 "tempo real" (com pausas e animações) tudo o que acontece nas 7
 camadas do modelo OSI quando uma mensagem é enviada de uma origem até
 um destino.
@@ -54,6 +54,11 @@ gcc -Wall -O2 -o osi_simulator osi_simulator.c
 ./osi_simulator
 ```
 
+### Para Python
+```bash
+py osi_simulator.py
+```
+
 ## Requisitos
 
 - Compilador `gcc` (ou compatível com C99/C11).
@@ -64,7 +69,8 @@ gcc -Wall -O2 -o osi_simulator osi_simulator.c
 ## Estrutura do projeto
 
 ```
-osi_simulator.c   -> código-fonte completo do simulador
+osi_simulator.c   -> código-fonte completo do simulador (C)
+osi_simulator.py  -> código-fonte completo do simulador (Python)
 Makefile          -> automação de build
 README.md         -> este arquivo
 ```
